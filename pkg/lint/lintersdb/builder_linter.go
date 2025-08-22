@@ -440,11 +440,6 @@ func (LinterBuilder) Build(cfg *config.Config) ([]*linter.Config, error) {
 			WithURL("https://github.com/ckaznocha/intrange").
 			WithNoopFallback(cfg, linter.IsGoLowerThanGo122()),
 
-		linter.NewConfig(ireturn.New(&cfg.Linters.Settings.Ireturn)).
-			WithSince("v1.43.0").
-			WithLoadForGoAnalysis().
-			WithURL("https://github.com/butuzov/ireturn"),
-
 		linter.NewConfig(lll.New(&cfg.Linters.Settings.Lll)).
 			WithSince("v1.8.0"),
 
@@ -461,12 +456,6 @@ func (LinterBuilder) Build(cfg *config.Config) ([]*linter.Config, error) {
 			WithSince("v1.34.0").
 			WithLoadForGoAnalysis().
 			WithURL("https://github.com/ashanbrown/makezero"),
-
-		linter.NewConfig(mirror.New()).
-			WithSince("v1.53.0").
-			WithLoadForGoAnalysis().
-			WithAutoFix().
-			WithURL("https://github.com/butuzov/mirror"),
 
 		linter.NewConfig(misspell.New(&cfg.Linters.Settings.Misspell)).
 			WithSince("v1.8.0").

@@ -58,15 +58,16 @@ If you value it, consider supporting us, we appreciate it!
 ### v2.2.1
 
 1. Linters bug fixes
-  * `varnamelen`: fix configuration
+
+* `varnamelen`: fix configuration
 
 ### v2.2.0
 
 1. New linters
-   * Add `arangolint` linter https://github.com/Crocmagnon/arangolint
-   * Add `embeddedstructfieldcheck` linter https://github.com/manuelarte/embeddedstructfieldcheck
-   * Add `noinlineerr` linter https://github.com/AlwxSin/noinlineerr
-   * Add `swaggo` formatter https://github.com/golangci/swaggoswag
+   * Add `arangolint` linter <https://github.com/Crocmagnon/arangolint>
+   * Add `embeddedstructfieldcheck` linter <https://github.com/manuelarte/embeddedstructfieldcheck>
+   * Add `noinlineerr` linter <https://github.com/AlwxSin/noinlineerr>
+   * Add `swaggo` formatter <https://github.com/golangci/swaggoswag>
 2. Linters new features or changes
    * `errcheck`: add `verbose` option
    * `funcorder`: from 0.2.1 to 0.5.0 (new option `alphabetical`)
@@ -155,7 +156,7 @@ The binaries of v2.1.0 have been published, but not the other artifacts (AUR, Do
    * Add `warn-unused` option for `fmt` command
    * Colored diff for `fmt` command (`golangci-lint fmt --diff-colored`)
 2. New linters
-   * Add `funcorder` linter https://github.com/manuelarte/funcorder
+   * Add `funcorder` linter <https://github.com/manuelarte/funcorder>
 3. Linters new features or changes
    * `go-errorlint`: from 1.7.1 to 1.8.0 (automatic error comparison and type assertion fixes)
    * ⚠️ `goconst`: `ignore-strings` is deprecated and replaced by `ignore-string-values`
@@ -216,7 +217,7 @@ The binaries of v2.1.0 have been published, but not the other artifacts (AUR, Do
    * 🌟 New `--fast-only` flag (cf. [Migration guide](https://golangci-lint.run/docs/product/migration-guide/#lintersfast))
    * 🌟 New option `linters.exclusions.warn-unused` to log a warning if an exclusion rule is unused.
 2. New linters/formatters
-   * Add `golines` formatter https://github.com/segmentio/golines
+   * Add `golines` formatter <https://github.com/segmentio/golines>
 3. Linters new features
    * ⚠️ Merge `staticcheck`, `stylecheck`, `gosimple` into one linter (`staticcheck`) (cf. [Migration guide](https://golangci-lint.run/docs/product/migration-guide/#lintersenablestylecheckgosimplestaticcheck))
    * `go-critic`: from 0.12.0 to 0.13.0
@@ -377,9 +378,9 @@ Cancelled due to CI failure.
    * Add support for SuggestedFixes 🎉 (35 linters can "autofix" reports).
    * Formatters (`gofmt`, `goimports`, `gofumpt`, `gci`) are applied after the suggested fixes.
 2. New linters
-   * Add `exptostd` linter https://github.com/ldez/exptostd
-   * Add `nilnesserr` linter https://github.com/alingse/nilnesserr
-   * Add `usetesting` linter https://github.com/ldez/usetesting
+   * Add `exptostd` linter <https://github.com/ldez/exptostd>
+   * Add `nilnesserr` linter <https://github.com/alingse/nilnesserr>
+   * Add `usetesting` linter <https://github.com/ldez/usetesting>
 3. Linters new features
    * `gci`: new options: `no-inline-comments`, `no-prefix-comments`
    * `gomoddirectives`: from 0.2.4 to 0.6.0 (new options: `go-version-pattern`, `toolchain-pattern`,`toolchain-forbidden`, `tool-forbidden`, `go-debug-forbidden`)
@@ -440,8 +441,8 @@ Cancelled due to CI failure.
 ### v1.62.0
 
 1. New linters
-   * Add `recvcheck` linter https://github.com/raeperd/recvcheck
-   * Add `iface` linter https://github.com/uudashr/iface
+   * Add `recvcheck` linter <https://github.com/raeperd/recvcheck>
+   * Add `iface` linter <https://github.com/uudashr/iface>
 2. Linters new features
    * `ginkgolinter`: from 0.17.0 to 0.18.0 (new option: `force-succeed`)
    * `gochecksumtype`: from 0.1.4 to 0.2.0 (new option: `default-signifies-exhaustive`)
@@ -617,8 +618,8 @@ Cancelled due to a CI problem.
 ### v1.58.0
 
 1. New linters
-   * `fatcontext`: https://github.com/Crocmagnon/fatcontext
-   * `canonicalheader`: https://github.com/lasiar/canonicalheader
+   * `fatcontext`: <https://github.com/Crocmagnon/fatcontext>
+   * `canonicalheader`: <https://github.com/lasiar/canonicalheader>
 2. Updated linters
    * `copyloopvar`: from 1.0.10 to 1.1.0 (`ignore-alias` is replaced by `check-alias` with the opposite behavior)
    * `decorder`: from 0.4.1 to 0.4.2
@@ -669,9 +670,10 @@ Cancelled due to a CI problem.
    * Remove deprecated Atom from Editor Integrations
 
 GitHub Action (v5.1.0) for golangci-lint:
-- supports for `pull`, `pull_request_target`, and `merge_group` events with the option `only-new-issues`.
-- ️️⚠️ `skip-pkg-cache` and `skip-build-cache` have been removed because the cache related to Go itself is already handled by `actions/setup-go`.
-- with golangci-lint v1.58, the file information (path and position) will be displayed on the log.
+
+* supports for `pull`, `pull_request_target`, and `merge_group` events with the option `only-new-issues`.
+* ️️⚠️ `skip-pkg-cache` and `skip-build-cache` have been removed because the cache related to Go itself is already handled by `actions/setup-go`.
+* with golangci-lint v1.58, the file information (path and position) will be displayed on the log.
 
 ### v1.57.2
 
@@ -698,8 +700,8 @@ GitHub Action (v5.1.0) for golangci-lint:
 ### v1.57.0
 
 1. New linters
-   * `copyloopvar`: https://github.com/karamaru-alpha/copyloopvar
-   * `intrange`: https://github.com/ckaznocha/intrange
+   * `copyloopvar`: <https://github.com/karamaru-alpha/copyloopvar>
+   * `intrange`: <https://github.com/ckaznocha/intrange>
 2. Updated linters
    * `dupword`: from 0.0.13 to 0.0.14
    * `gci`: from 0.12.1 to 0.12.3
@@ -709,7 +711,7 @@ GitHub Action (v5.1.0) for golangci-lint:
    * `go-spancheck`: from 0.5.2 to 0.5.3
    * `gomodguard`: from 1.3.0 to 1.3.1
    * `govet`: deprecation of `check-shadowing` ⚠️
-   * `govet`: disable temporarily `httpresponse` because of a bug https://github.com/golang/go/issues/66259
+   * `govet`: disable temporarily `httpresponse` because of a bug <https://github.com/golang/go/issues/66259>
    * `misspell`: add `extra-words`
    * `musttag`: from 0.8.0 to 0.9.0
    * `nakedret`: from 2.0.2 to 2.0.4
@@ -724,7 +726,7 @@ GitHub Action (v5.1.0) for golangci-lint:
    * `wrapcheck`: from 2.8.1 to 2.8.3
    * Disable `copyloopvar` and `intrange` on Go < 1.22
 3. Enhancements
-   * 🧩New custom linters system https://golangci-lint.run/docs/plugins/module-plugins/
+   * 🧩New custom linters system <https://golangci-lint.run/docs/plugins/module-plugins/>
    * Allow running only a specific linter without modifying the file configuration (`--enable-only`)
    * Allow custom sort order for the reports (`output.sort-order`)
    * Automatically adjust the maximum concurrency to the container CPU quota if `run.concurrency=0`
@@ -744,9 +746,9 @@ GitHub Action (v5.1.0) for golangci-lint:
    * Improve 'no go files to analyze' message
    * Use `GOTOOLCHAIN=auto` inside the Docker images
 5. Documentation
-   * ⚠️ Define the linter deprecation cycle https://golangci-lint.run/docs/product/roadmap/#linter-deprecation-cycle
+   * ⚠️ Define the linter deprecation cycle <https://golangci-lint.run/docs/product/roadmap/#linter-deprecation-cycle>
    * 🎉Use information from the previous release to create linter pages
-   * Publish JSON schema on https://golangci-lint.run/jsonschema/golangci.jsonschema.json
+   * Publish JSON schema on <https://golangci-lint.run/jsonschema/golangci.jsonschema.json>
    * Reorganize documentation pages
    * Add an explanation about the configuration file inside golangci-lint repository
 
@@ -779,7 +781,7 @@ GitHub Action (v5.1.0) for golangci-lint:
 ### v1.56.0
 
 1. new linters
-   * `spancheck`: https://github.com/jjti/go-spancheck
+   * `spancheck`: <https://github.com/jjti/go-spancheck>
 2. updated linters
    * `depguard`: from 2.1.0 to 2.2.0
    * `exhaustive`: from 0.11.0 to 0.12.0
@@ -826,7 +828,7 @@ GitHub Action (v5.1.0) for golangci-lint:
 
 `testifylint` has [breaking changes](https://github.com/Antonboom/testifylint/releases/tag/v1.0.0) about enabling/disabling checks:
 
-- If you were using the option `enable` with a filtered list of checks, you should either add `disable-all: true` (1) or use `disable` field (2).
+* If you were using the option `enable` with a filtered list of checks, you should either add `disable-all: true` (1) or use `disable` field (2).
 
     ```yml
       # Example (1)
@@ -873,12 +875,12 @@ GitHub Action (v5.1.0) for golangci-lint:
 ### v1.55.0
 
 1. new linters
-   * `gochecksumtype`: https://github.com/alecthomas/go-check-sumtype
-   * `inamedparam`: https://github.com/macabu/inamedparam
-   * `perfsprint`: https://github.com/catenacyber/perfsprint
-   * `protogetter`: https://github.com/ghostiam/protogetter
-   * `sloglint`: https://github.com/go-simpler/sloglint
-   * `testifylint`: https://github.com/Antonboom/testifylint
+   * `gochecksumtype`: <https://github.com/alecthomas/go-check-sumtype>
+   * `inamedparam`: <https://github.com/macabu/inamedparam>
+   * `perfsprint`: <https://github.com/catenacyber/perfsprint>
+   * `protogetter`: <https://github.com/ghostiam/protogetter>
+   * `sloglint`: <https://github.com/go-simpler/sloglint>
+   * `testifylint`: <https://github.com/Antonboom/testifylint>
 2. updated linters
    * `bidichk`: from 0.2.4 to 0.2.7
    * `decorder`: from 0.4.0 to 0.4.1
@@ -996,10 +998,9 @@ GitHub Action (v5.1.0) for golangci-lint:
 ### v1.53.0
 
 1. new linters
-   * `gosmopolitan`: https://github.com/xen0n/gosmopolitan
-   * `mirror`: https://github.com/butuzov/mirror
-   * `tagalign`: https://github.com/4meepo/tagalign
-   * `zerologlint`: https://github.com/ykadowak/zerologlint
+   * `gosmopolitan`: <https://github.com/xen0n/gosmopolitan>
+   * `tagalign`: <https://github.com/4meepo/tagalign>
+   * `zerologlint`: <https://github.com/ykadowak/zerologlint>
 2. updated linters
    * `bodyclose`: bump to HEAD
    * `containedctx`: from 1.0.2 to 1.0.3
@@ -1122,9 +1123,9 @@ GitHub Action (v5.1.0) for golangci-lint:
 ### v1.51.0
 
 1. new linters
-   * `ginkgolinter`: https://github.com/nunnatsa/ginkgolinter
-   * `musttag`: https://github.com/tmzane/musttag
-   * `gocheckcompilerdirectives`: https://github.com/leighmcculloch/gocheckcompilerdirectives
+   * `ginkgolinter`: <https://github.com/nunnatsa/ginkgolinter>
+   * `musttag`: <https://github.com/tmzane/musttag>
+   * `gocheckcompilerdirectives`: <https://github.com/leighmcculloch/gocheckcompilerdirectives>
 2. updated linters
    * `bodyclose`: to HEAD
    * `dupword`: from 0.0.7 to 0.0.9
@@ -1180,8 +1181,8 @@ GitHub Action (v5.1.0) for golangci-lint:
 ### v1.50.0
 
 1. new linters
-   * `dupword`: https://github.com/Abirdcfly/dupword
-   * `testableexamples`: https://github.com/maratori/testableexamples
+   * `dupword`: <https://github.com/Abirdcfly/dupword>
+   * `testableexamples`: <https://github.com/maratori/testableexamples>
 2. updated linters
    * `contextcheck`: change owner
    * `contextcheck`: from 1.0.6 to 1.1.2
@@ -1212,9 +1213,9 @@ GitHub Action (v5.1.0) for golangci-lint:
 IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 
 1. new linters
-   * `interfacebloat`: https://github.com/sashamelentyev/interfacebloat
-   * `logrlint`: https://github.com/timonwong/logrlint
-   * `reassign`: https://github.com/curioswitch/go-reassign
+   * `interfacebloat`: <https://github.com/sashamelentyev/interfacebloat>
+   * `logrlint`: <https://github.com/timonwong/logrlint>
+   * `reassign`: <https://github.com/curioswitch/go-reassign>
 2. updated linters
    * `go-colorable`: from 0.1.12 to 0.1.13
    * `go-critic`: from 0.6.3 to 0.6.4
@@ -1243,7 +1244,7 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### v1.48.0
 
 1. new linters
-   * `usestdlibvars`:https://github.com/sashamelentyev/usestdlibvars
+   * `usestdlibvars`:<https://github.com/sashamelentyev/usestdlibvars>
 2. updated linters
    * `contextcheck`: disable linter
    * `errcheck`: from 1.6.1 to 1.6.2
@@ -1289,8 +1290,8 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### v1.47.0
 
 1. new linters:
-   * `asasalint`: https://github.com/alingse/asasalint
-   * `nosnakecase`: https://github.com/sivchari/nosnakecase
+   * `asasalint`: <https://github.com/alingse/asasalint>
+   * `nosnakecase`: <https://github.com/sivchari/nosnakecase>
 2. updated linters:
    * `decorder`: from 0.2.1 to 0.2.2
    * `errcheck`: from 1.6.0 to 1.6.1
@@ -1345,10 +1346,10 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### v1.46.0
 
 1. new linters:
-   * `execinquery`: https://github.com/lufeee/execinquery
-   * `nonamedreturns`: https://github.com/firefart/nonamedreturns
-   * `nosprintfhostport`: https://github.com/stbenjam/no-sprintf-host-port
-   * `exhaustruct`: https://github.com/GaijinEntertainment/go-exhaustruct
+   * `execinquery`: <https://github.com/lufeee/execinquery>
+   * `nonamedreturns`: <https://github.com/firefart/nonamedreturns>
+   * `nosprintfhostport`: <https://github.com/stbenjam/no-sprintf-host-port>
+   * `exhaustruct`: <https://github.com/GaijinEntertainment/go-exhaustruct>
 2. updated linters:
    * `bidichk`: from 0.2.2 to 0.2.3
    * `deadcode`: bump to HEAD
@@ -1447,11 +1448,11 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### v1.44.0
 
 1. new linters:
-   * `containedctx`: https://github.com/sivchari/containedctx
-   * `decorder`: https://gitlab.com/bosi/decorder
-   * `errchkjson`: https://github.com/breml/errchkjson
-   * `maintidx`: https://github.com/yagipy/maintidx
-   * `grouper`: https://github.com/leonklingele/grouper
+   * `containedctx`: <https://github.com/sivchari/containedctx>
+   * `decorder`: <https://gitlab.com/bosi/decorder>
+   * `errchkjson`: <https://github.com/breml/errchkjson>
+   * `maintidx`: <https://github.com/yagipy/maintidx>
+   * `grouper`: <https://github.com/leonklingele/grouper>
 2. updated linters:
    * `asciicheck`: bump to v0.1.1
    * `bidichk`: from 0.1.1 to 0.2.1
@@ -1499,7 +1500,7 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### November 2021
 
 1. new linters:
-   * `bidichk`: https://github.com/breml/bidichk
+   * `bidichk`: <https://github.com/breml/bidichk>
 2. update linters:
    * `nestif`: from 0.3.0 to 0.3.1
    * `rowserrcheck`: from 1.1.0 to 1.1.1
@@ -1515,8 +1516,8 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### october 2021
 
 1. new linters:
-   * `contextcheck`: https://github.com/kkHAIKE/contextcheck
-   * `varnamelen`: https://github.com/blizzy78/varnamelen
+   * `contextcheck`: <https://github.com/kkHAIKE/contextcheck>
+   * `varnamelen`: <https://github.com/blizzy78/varnamelen>
 2. update linters:
    * `gochecknoglobals`: to v0.1.0
    * `gosec`: filter issues according to the severity and confidence
@@ -1531,9 +1532,8 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### September 2021
 
 1. new linters:
-   * `ireturn`: https://github.com/butuzov/ireturn
-   * `nilnil`: https://github.com/Antonboom/nilnil
-   * `tenv`: https://github.com/sivchari/tenv
+   * `nilnil`: <https://github.com/Antonboom/nilnil>
+   * `tenv`: <https://github.com/sivchari/tenv>
 2. update linters:
    * `errcheck`: update to HEAD
    * `errname`: from 0.1.4 to 0.1.5
@@ -1548,7 +1548,7 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### August 2021
 
 1. new linters:
-   * `errname`: https://github.com/Antonboom/errname
+   * `errname`: <https://github.com/Antonboom/errname>
 2. update linters:
    * `errname`: from 0.1.3 to 0.1.4
    * `go-critic`: fix invalid type conversions.
@@ -1597,8 +1597,8 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### May 2021
 
 1. new linters:
-   * `tagliatelle`: https://github.com/ldez/tagliatelle
-   * `promlinter`: https://github.com/yeya24/promlinter
+   * `tagliatelle`: <https://github.com/ldez/tagliatelle>
+   * `promlinter`: <https://github.com/yeya24/promlinter>
 2. update linters:
    * `durationcheck`: from 0.0.6 to 0.0.7
    * `errorlint`: bump to HEAD
@@ -1640,8 +1640,8 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### April 2021
 
 1. new linters:
-   * `tagliatelle`: https://github.com/ldez/tagliatelle
-   * `promlinter`: https://github.com/yeya24/promlinter
+   * `tagliatelle`: <https://github.com/ldez/tagliatelle>
+   * `promlinter`: <https://github.com/yeya24/promlinter>
 2. update linters:
    * `godot`: from 1.4.4 to 1.4.6
    * `wrapcheck`: from 1.0.0 to 1.2.0
@@ -1661,7 +1661,7 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### March 2021
 
 1. new linters:
-   * `gomoddirectives`: https://github.com/ldez/gomoddirectives
+   * `gomoddirectives`: <https://github.com/ldez/gomoddirectives>
 2. update linters:
    * `go-critic`: from 0.5.4 to 0.5.5
    * `gofumpt`: from v0.1.0 to v0.1.1
@@ -1691,13 +1691,13 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### February 2021
 
 1. new linters:
-   * `durationcheck`: https://github.com/charithe/durationcheck
-   * `revive`: https://github.com/mgechev/revive
-   * `cyclop`: https://github.com/bkielbasa/cyclop
-   * `wastedassign`: https://github.com/sanposhiho/wastedassign
-   * `importas`: https://github.com/julz/importas
-   * `nilerr`: https://github.com/gostaticanalysis/nilerr
-   * `forcetypeassert`: https://github.com/gostaticanalysis/forcetypeassert
+   * `durationcheck`: <https://github.com/charithe/durationcheck>
+   * `revive`: <https://github.com/mgechev/revive>
+   * `cyclop`: <https://github.com/bkielbasa/cyclop>
+   * `wastedassign`: <https://github.com/sanposhiho/wastedassign>
+   * `importas`: <https://github.com/julz/importas>
+   * `nilerr`: <https://github.com/gostaticanalysis/nilerr>
+   * `forcetypeassert`: <https://github.com/gostaticanalysis/forcetypeassert>
    * `govet`: add `stringintconv` and `ifaceassert`
 2. update linters:
    * `prealloc`: Use upstream version
@@ -1739,8 +1739,8 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### January 2021
 
 1. new linters:
-   * `predeclared`: https://github.com/nishanths/predeclared
-   * `ifshort`: https://github.com/esimonov/ifshort
+   * `predeclared`: <https://github.com/nishanths/predeclared>
+   * `ifshort`: <https://github.com/esimonov/ifshort>
 2. update linters:
    * `go-critic` from 0.5.2 to 0.5.3
    * `thelper` from 0.1.0 to 0.2.1
@@ -1759,9 +1759,9 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### December 2020
 
 1. new linters:
-   * `forbidigo`: https://github.com/ashanbrown/forbidigo
-   * `makezero`: https://github.com/ashanbrown/makezero
-   * `thelper`: https://github.com/kulti/thelper
+   * `forbidigo`: <https://github.com/ashanbrown/forbidigo>
+   * `makezero`: <https://github.com/ashanbrown/makezero>
+   * `thelper`: <https://github.com/kulti/thelper>
 2. update linters:
    * `go-header` from v0.3.1 to v0.4.2
    * `go-mnd` from v2.0.0 to v2.2.0
@@ -1791,12 +1791,12 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### November 2020
 
 1. new linters:
-   * `paralleltest`: https://github.com/kunwardeep/paralleltest
+   * `paralleltest`: <https://github.com/kunwardeep/paralleltest>
 2. update linters:
    * `godot` from v0.4.9 to v1.3.0
    * `exportloopref` from v0.1.7 to v0.1.8
    * `gosec` from 2.4.0 to 2.5.0
-   * `goconst` using upstream https://github.com/jgautheron/goconst
+   * `goconst` using upstream <https://github.com/jgautheron/goconst>
 3. `DefaultExcludePatterns` should only be used for specified linter (#1494)
 4. unknown linter breaks //nolint (#1497)
 5. report all unknown linters at once (#1477)
@@ -1817,15 +1817,15 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 ### October 2020
 
 1. new linters:
-   * `exhaustivestruct`: https://github.com/mbilski/exhaustivestruct
-   * `go-errorlint`: https://github.com/polyfloyd/go-errorlint
-   * `tparallel`: https://github.com/moricho/tparallel
-   * `wrapcheck`: https://github.com/tomarrell/wrapcheck
+   * `exhaustivestruct`: <https://github.com/mbilski/exhaustivestruct>
+   * `go-errorlint`: <https://github.com/polyfloyd/go-errorlint>
+   * `tparallel`: <https://github.com/moricho/tparallel>
+   * `wrapcheck`: <https://github.com/tomarrell/wrapcheck>
 2. update linters:
    * `honnef.co/go/tools` from 2020.1.5 to 2020.1.6
    * `exhaustivestruct` from v1.0.1 to v1.1.0
    * `exhaustive` to v0.1.0
-   * `gochecknoglobals`: use https://github.com/leighmcculloch/gochecknoglobals
+   * `gochecknoglobals`: use <https://github.com/leighmcculloch/gochecknoglobals>
 3. add support for powershell completion (#1408)
 4. add `.golangci.yaml` to list of configuration files searched on startup (#1364)
 5. support for only specifying default severity (#1396)
@@ -1890,8 +1890,8 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
 
 ### August 2020
 
-1. new `nlreturn` linter: https://github.com/ssgreg/nlreturn
-2. new `gci` linter: https://github.com/daixiang0/gci
+1. new `nlreturn` linter: <https://github.com/ssgreg/nlreturn>
+2. new `gci` linter: <https://github.com/daixiang0/gci>
 3. support `latest` version of golangci-lint in golangci-lint-action
 4. update `gosec` linter from 2.3.0 to 2.4.0
 5. update `godot` linter from 0.4.2 to 0.4.8
@@ -1921,7 +1921,6 @@ IMPORTANT: `varcheck` and `deadcode` has been removed of default linters.
     * bump `lodash` from 4.17.15 to 4.17.19 in /tools
     * bump `golangci/golangci-lint-action` from v1.2.2 to v2
     * bump `github.com/valyala/quicktemplate` from 1.5.0 to 1.5.1
-
 
 ### June 2020
 

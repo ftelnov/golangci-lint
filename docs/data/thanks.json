@@ -112,15 +112,6 @@
     "avatar": "https://github.com/breml.png"
   },
   {
-    "name": "butuzov",
-    "linters": [
-      "ireturn",
-      "mirror"
-    ],
-    "profile": "https://github.com/sponsors/butuzov",
-    "avatar": "https://github.com/butuzov.png"
-  },
-  {
     "name": "catenacyber",
     "linters": [
       "perfsprint"
